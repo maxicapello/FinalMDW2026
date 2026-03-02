@@ -70,24 +70,24 @@ function Register() {
 
       const result = await response.json();
       if (response.ok) {
-        setModalMessage(result.message); // Mensaje de éxito
-        setIsRegistered(true); // Cambiar estado de registro exitoso
-        reset(); // Resetear los campos del formulario
+        setModalMessage(result.message);
+        setIsRegistered(true); 
+        reset(); 
       } else {
-        setModalMessage(result.message); // Mensaje de error del servidor
+        setModalMessage(result.message); 
       }
     } catch (error) {
       console.error("Error al realizar la solicitud:", error);
       setModalMessage("Error al conectar con el servidor.");
     } finally {
-      setModalShow(true); // Mostrar el modal con el mensaje
+      setModalShow(true);
     }
   };
 
   const handleCloseModal = () => {
     setModalShow(false);
     if (isRegistered) {
-      navigate("/login"); // Redirigir al login si el registro fue exitoso
+      navigate("/login"); 
     }
   };
 

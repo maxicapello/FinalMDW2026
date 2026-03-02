@@ -12,7 +12,7 @@ import Series from "./components/Pages/Todas/SeriesTodas";
 import ScrollToTop from "./components/layout/Scroll/scrolltoTop";
 import Generos from "./components/Pages/Generos/Generos";
 import NotFound from "./components/Pages/NotFound/NotFound";
-import ProfileContainer from "./components/Pages/Profile/ProfileContainer";
+import ProfileContainer from "./components/Pages/profile/ProfileContainer";
 import Admin from "./components/Pages/admin/admin";
 
 function App() {
